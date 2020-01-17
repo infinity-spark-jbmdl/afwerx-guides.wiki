@@ -1,5 +1,3 @@
-## Maintainer Review Checklist
-
 The checklist is for maintainers to use for review before merging pull requests.
 
 1. Replace spaces in file name with a dash, e.g. `my-new-guide.md`
